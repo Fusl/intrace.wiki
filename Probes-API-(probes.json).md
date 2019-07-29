@@ -4,7 +4,7 @@
 * Output (Response):
   * Format: `json`
   * Syntax: (Object)
-    * "{Probe ID (32 char 0-9a-f string)}": (Object)
+    * "{Probe ID (5 char 0-9a-fA-F string)}": (Object)
       * "country": (String) "{Country Name}"
       * "city": (String) "{City Name}"
       * "unlocode": (String) "{UNECE UN/LOCODE}"
